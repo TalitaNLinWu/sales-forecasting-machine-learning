@@ -588,8 +588,7 @@ Sales-Forecasting/
 ├── data/
 │   ├── train.csv
 │   ├── store.csv
-│   ├── test.csv
-│   └── sales_forecast_predictions.csv
+│   └──test.csv
 │
 ├── images/
 │   ├── sales_distribution.png
@@ -599,7 +598,8 @@ Sales-Forecasting/
 │   └── future_sales_forecast.png
 │
 ├── notebooks/
-│   └── sales_forecasting.ipynb
+│   ├── sales_forecasting.ipynb
+│   └── sales_forecast_predictions.csv
 │
 ├── README.md
 ├── requirements.txt
