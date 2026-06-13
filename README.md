@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Sales Forecasting with Machine Learning
 
 Predicting future retail sales using Machine Learning techniques, store information, promotional campaigns, competition data, and temporal patterns.
