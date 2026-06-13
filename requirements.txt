@@ -1,7 +1,16 @@
+<<<<<<< HEAD
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
 xgboost
+=======
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+>>>>>>> 4814a8aff2e31b5c1319893d95b5667778e0526b
 jupyter
