@@ -615,5 +615,4 @@ LinkedIn:
 https://www.linkedin.com/in/talita-niqian-lin-wu/
 
 GitHub:
->>>>>>> 4814a8aff2e31b5c1319893d95b5667778e0526b
 https://github.com/TalitaNLinWu
